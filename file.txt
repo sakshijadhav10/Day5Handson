@@ -1,2 +1,0 @@
-This is the sample demo file.
-I created this file to demonstrate the git commands.
